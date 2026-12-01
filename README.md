@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Perfil Secundário
 
-<!--
-**vnii-save/vnii-save** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Esta é minha conta secundária no GitHub.
 
-Here are some ideas to get you started:
+Para conhecer meus projetos e acompanhar minhas atividades, acesse meu perfil principal:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Perfil Principal
+
+[![GitHub](https://img.shields.io/badge/GitHub-vnii--dev-0D1117?style=for-the-badge&logo=github&logoColor=8AB4F8)](https://github.com/vnii-dev)
+
+---
+
+<sub>Conta secundária de [@vnii-dev](https://github.com/vnii-dev).</sub>
